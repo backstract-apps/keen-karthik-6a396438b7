@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: keen-karthik-6a396438b7-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: keen-karthik-6a396438b7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
